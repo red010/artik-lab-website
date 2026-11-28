@@ -21,7 +21,7 @@ Un lavoro è finito quando quattro cose sono vere insieme: una persona in aziend
 ## Come si svolge il lavoro.
 
 1. **Si descrive il lavoro**: L'azienda racconta chi lo fa oggi, quante volte al mese e dove si perde tempo. Non serve sapere quale strumento comprare.
-   Entra: chi fa il lavoro oggi, quante volte al mese, dove si perde tempo · Resta: la descrizione del lavoro · Chi decide: chi lo fa oggi e la direzione · Quanto dura: una prima conversazione
+   Entra: chi fa il lavoro oggi, quante volte al mese, dove si perde tempo · Resta: la descrizione del lavoro · Chi decide: chi lo fa oggi e la direzione · Quanto dura: una prima consulenza
 2. **Si verifica che stia in un giorno**: Artik Lab controlla che il lavoro sia descrivibile, che i file esistano e si possano copiare in una cartella e che ci sia una persona incaricata di usare la procedura dopo. Se manca qualcosa, si scopre qui, prima di proporre la giornata.
    Entra: la descrizione e un esempio di file · Resta: un parere scritto: sta in un giorno oppure no, e che cosa non si farà · Chi decide: Artik Lab · Quanto dura: prima di proporre la giornata
 3. **Si riceve la proposta**: Quale lavoro, che cosa si fa nella giornata, quale abbonamento all'intelligenza artificiale l'azienda deve attivare a proprio nome, quali cartelle preparare. Artik Lab non rivende abbonamenti e non risponde del loro servizio.
@@ -226,6 +226,7 @@ In un giorno in sede resta l'intelligenza artificiale intestata all'azienda e la
 - [Software](https://ar-tik.com/sviluppo-software-tecnico-ai.md): Lo sviluppo software viene dopo, se serve un collegamento permanente.
 - [Atlante AI](https://ar-tik.com/atlante-applicazioni-ai-imprese.md): L'Atlante aiuta a riconoscere un lavoro simile.
 - [FAQ](https://ar-tik.com/domande-frequenti-ai-aziende.md): Le FAQ aiutano a scegliere tra i servizi.
+- [AI per piccole e medie imprese](https://ar-tik.com/intelligenza-artificiale-pmi.md): Avvio operativo, corso e consulenza a confronto, per chi non ha ancora scelto.
 
 ## Tre campi. Si riceve un parere. Poi, se ha senso, si fissa il giorno.
 

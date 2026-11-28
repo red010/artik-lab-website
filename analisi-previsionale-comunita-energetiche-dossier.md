@@ -80,7 +80,7 @@ La piattaforma racconta che cosa è successo: quanta energia è stata condivisa,
 
 ## Il passo successivo
 
-Portare i dati di consumo che ci sono già: export del portale del distributore e bollette. Artik Lab dice se bastano, prima di impegnarsi in un progetto. La prima conversazione dura 30 minuti ed è gratuita: scrivere a dtr@ar-tik.com con oggetto «Richiesta di analisi per una CER». Il messaggio arriva a una persona di Artik Lab, che lo legge e risponde di persona.
+Portare i dati di consumo che ci sono già: export del portale del distributore e bollette. Artik Lab dice se bastano, prima di impegnarsi in un progetto. La prima consulenza dura 30 minuti ed è gratuita: scrivere a dtr@ar-tik.com con oggetto «Richiesta di analisi per una CER». Il messaggio arriva a una persona di Artik Lab, che lo legge e risponde di persona.
 
 [Scrivere a dtr@ar-tik.com](mailto:dtr@ar-tik.com?subject=Richiesta%20di%20analisi%20per%20una%20CER)
 

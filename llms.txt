@@ -4,6 +4,7 @@
 
 ## Guide e pagine principali
 - [Artik Lab](https://ar-tik.com/index.md): Artik Lab aiuta imprese e funzioni aziendali a scegliere, governare e realizzare il primo uso utile dell'AI: mappatura dei processi, business case, formazione dei team, analisi dati e prototipi controllati.
+- [Intelligenza artificiale per le PMI](https://ar-tik.com/intelligenza-artificiale-pmi.md): Corsi in azienda, consulenza e Avvio operativo per piccole e medie imprese che vogliono usare l'intelligenza artificiale su un lavoro preciso. Artik Lab ha sede a Torino e lavora nelle aziende del Piemonte e del resto d'Italia.
 - [Atlante applicazioni AI](https://ar-tik.com/atlante-applicazioni-ai-imprese.md): Una mappa pubblica di esempi concreti per riconoscere dove l'intelligenza artificiale può ridurre tempi, errori, rischi o ritardi decisionali nei processi aziendali.
 - [FAQ AI per aziende](https://ar-tik.com/domande-frequenti-ai-aziende.md): Domande per scegliere tra consulenza, corsi, analisi dati e software, prima di iniziare.
 

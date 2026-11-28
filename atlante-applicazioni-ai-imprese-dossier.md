@@ -4,7 +4,7 @@ Questo dossier pubblico estende la pagina HTML con il repertorio strutturato del
 
 ## Definizione
 
-Ogni scheda descrive un esempio di uso: quali dati o materiali entrano, quale risultato può essere prodotto, quale valore aziendale può generare e quali controlli restano umani. Artik Lab parte sempre da una prima conversazione di diagnosi e progetta soluzioni specifiche sul contesto del cliente.
+Ogni scheda descrive un esempio di uso: quali dati o materiali entrano, quale risultato può essere prodotto, quale valore aziendale può generare e quali controlli restano umani. Artik Lab parte sempre da una prima consulenza di diagnosi e progetta soluzioni specifiche sul contesto del cliente.
 
 ## Dataset pubblico
 
@@ -684,7 +684,7 @@ Casi, materiali e vincoli vengono esplorati per generare ipotesi, scenari, conce
 La pagina serve a orientare. La soluzione nasce solo dopo aver visto settore, vincoli, dati disponibili, responsabilità e decisione da migliorare.
 
 1. **Quadro preliminare**: Prima dell'incontro si prepara una lettura del contesto pubblico e dei materiali eventualmente condivisi.
-2. **Conversazione strutturata**: Durante la call si individuano due o tre processi ad alto potenziale e si chiariscono vincoli, rischi e urgenze.
+2. **Consulenza strutturata**: Durante la call si individuano due o tre processi ad alto potenziale e si chiariscono vincoli, rischi e urgenze.
 3. **Proposta mirata**: L'output è un percorso calibrato: formazione, consulenza, analisi dati o prototipo tecnico, con risultati attesi e criteri di controllo.
 
 ## Domande frequenti

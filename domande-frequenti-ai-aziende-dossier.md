@@ -4,7 +4,7 @@ Questo dossier pubblico estende la pagina FAQ con campi strutturati, segnali di 
 
 ## Definizione
 
-Ogni risposta aiuta a capire il prossimo passo utile. Artik Lab parte da una prima conversazione di diagnosi, legge processo, dati, vincoli e responsabilità, poi propone il formato più adatto al contesto reale del cliente.
+Artik Lab analizza processo, dati, vincoli e responsabilità, poi propone il formato più adatto al contesto reale del cliente.
 
 ## Dataset pubblico
 
@@ -33,7 +33,7 @@ Il dossier riprende domande e risposte visibili nella pagina HTML e aggiunge cam
 
 ### Quanto costa?
 
-La proposta arriva dopo il parere o dopo la prima conversazione.
+La proposta arriva dopo il parere o dopo la prima consulenza.
 
 In queste pagine non c'è un listino.
 
@@ -44,8 +44,8 @@ In queste pagine non c'è un listino.
 - Need signals: interesse per l'AI senza progetto definito
 - Related services: Consulenza manageriale AI, Analisi dati agentica
 - Related courses: nessuno
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Dove stanno i dati durante il lavoro?
 
@@ -60,8 +60,8 @@ Nell'analisi dati si lavora su un estratto concordato, con un perimetro scritto.
 - Need signals: dati personali o riservati coinvolti
 - Related services: Analisi dati agentica
 - Related courses: nessuno
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### La consulenza serve a vendere poi un software?
 
@@ -76,7 +76,7 @@ Costruire, se serve, è una scelta successiva. Avvio operativo non collega il ge
 - Need signals: scelta di strumenti prima del processo
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 - Next step: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
 ### Ho già fatto un corso sull'IA. Serve ancora?
@@ -92,14 +92,14 @@ Qui, in un giorno, resta una procedura in uso sui file dell'azienda — oppure u
 - Need signals: competenze AI non allineate tra ruoli
 - Related services: Analisi dati agentica
 - Related courses: AI Workflow Redesign Lab
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Quando si vede qualcosa di concreto?
 
 Avvio operativo: un giorno in sede.
 
-Analisi: dopo l'estratto concordato. Prima conversazione: 30 minuti, gratuita.
+Analisi: dopo l'estratto concordato. Prima consulenza: 30 minuti, gratuita.
 
 - ID: objection-timing
 - Area: Dubbi prima di scrivere: costo, dati, tempi
@@ -108,8 +108,8 @@ Analisi: dopo l'estratto concordato. Prima conversazione: 30 minuti, gratuita.
 - Need signals: decisioni ricorrenti lente
 - Related services: Analisi dati agentica
 - Related courses: nessuno
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Si può usare un incentivo o un fondo per questo lavoro?
 
@@ -124,8 +124,8 @@ Il lavoro deve comunque reggere senza incentivo: non si promettono bandi né imp
 - Need signals: interesse per l'AI senza progetto definito
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Quante attività si possono fare, una dopo l'altra?
 
@@ -140,17 +140,33 @@ Un lavoro per volta, portato fino in fondo.
 - Need signals: lavoro manuale ripetitivo
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
-- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
+
+### Che cosa si può automatizzare in un giorno, e che cosa no?
+
+In un giorno si porta fino in fondo un lavoro solo: un'offerta da una mail, un plico di documenti, un report da un export Excel.
+
+Resta una procedura scritta, sui file dell'azienda. Il lavoro è finito quando una persona la usa sui file veri, la settimana dopo. Non resta un software, né un collegamento al gestionale, né un sistema che invia da solo.
+
+- ID: objection-one-day
+- Area: Dubbi prima di scrivere: costo, dati, tempi
+- Audience: direzione e imprenditori
+- Search intent: scelta del percorso
+- Need signals: lavoro manuale ripetitivo
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+- Next step: Avvio operativo
 
 
 ## Da dove iniziare
 
-### Da dove conviene partire se l'azienda non ha ancora un progetto AI definito?
+### Da dove comincia una PMI che vuole usare l'intelligenza artificiale?
 
-Conviene partire da un processo, non da uno strumento.
+Da un lavoro, non da uno strumento.
 
-Il primo lavoro è scegliere una decisione ricorrente, un costo visibile o un rischio che vale la pena ridurre. La prima conversazione serve a capire se il passo corretto è consulenza, corso, analisi dati o prototipo controllato.
+Si sceglie un compito che si ripete, una decisione che arriva tardi o un costo visibile. Se il lavoro è chiaro, si parte da Avvio operativo; se non lo è, da un corso o dalla consulenza.
 
 - ID: start-without-project
 - Area: Da dove iniziare
@@ -160,7 +176,7 @@ Il primo lavoro è scegliere una decisione ricorrente, un costo visibile o un ri
 - Related services: Consulenza manageriale AI
 - Related courses: AI Workflow Redesign Lab
 - Risk or limit: Partire dal modello o dal tool crea spesso prove isolate senza ritorno misurabile.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Prima consulenza gratuita di 30 minuti
 
 ### Come scegliere il primo processo da migliorare con l'AI?
 
@@ -176,7 +192,7 @@ Sono buoni candidati i passaggi con email ripetitive, documenti da leggere, prio
 - Related services: Consulenza manageriale AI
 - Related courses: AI Workflow Redesign Lab
 - Risk or limit: Partire dal modello o dal tool crea spesso prove isolate senza ritorno misurabile.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Un'impresa senza team IT interno può iniziare?
 
@@ -227,39 +243,39 @@ Non serve essere maturi su tutto. Serve però avere almeno un problema concreto,
 - Next step: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
 
-## Prima conversazione e metodo
+## Prima consulenza e metodo
 
-### Che cosa preparare per la prima conversazione?
+### Che cosa preparare per la prima consulenza?
 
 È utile preparare un processo, un esempio di materiale e una decisione da migliorare.
 
 Non servono documenti perfetti. Bastano contesto, vincoli, ruoli coinvolti, dati disponibili e una descrizione di cosa oggi richiede troppo tempo o genera rischio.
 
 - ID: discovery-prepare
-- Area: Prima conversazione e metodo
+- Area: Prima consulenza e metodo
 - Audience: manager e responsabili di funzione
 - Search intent: orientamento iniziale
 - Need signals: interesse per l'AI senza progetto definito, dati disponibili ma non ancora valutati
 - Related services: Consulenza manageriale AI
 - Related courses: AI Workflow Redesign Lab
 - Risk or limit: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### Quanto dura la prima conversazione?
+### Quanto dura la prima consulenza?
 
 Trenta minuti, gratuiti, per capire il perimetro iniziale.
 
-L'obiettivo non è risolvere tutto nell'incontro, ma distinguere bisogno, vincoli e prossimo passo. Dopo la conversazione può emergere una proposta di corso, consulenza, analisi dati o prototipo.
+L'obiettivo non è risolvere tutto nell'incontro, ma distinguere bisogno, vincoli e prossimo passo. Dopo la consulenza può emergere una proposta di corso, consulenza, analisi dati o prototipo.
 
 - ID: discovery-duration
-- Area: Prima conversazione e metodo
+- Area: Prima consulenza e metodo
 - Audience: direzione e imprenditori
 - Search intent: orientamento iniziale
 - Need signals: interesse per l'AI senza progetto definito
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
 - Risk or limit: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Che cosa esce dalla diagnosi iniziale?
 
@@ -268,7 +284,7 @@ Esce un'indicazione sul formato più sensato e sui rischi da governare.
 La diagnosi può indicare formazione, mappa opportunità, verifica dati, prototipo tecnico o stop temporaneo. Il valore è evitare un investimento sbagliato prima di impegnare tempo e budget.
 
 - ID: discovery-output
-- Area: Prima conversazione e metodo
+- Area: Prima consulenza e metodo
 - Audience: manager e responsabili di funzione
 - Search intent: scelta del percorso
 - Need signals: interesse per l'AI senza progetto definito, scelta di strumenti prima del processo
@@ -277,37 +293,53 @@ La diagnosi può indicare formazione, mappa opportunità, verifica dati, prototi
 - Risk or limit: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
 - Next step: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
-### Chi dovrebbe partecipare alla prima conversazione?
+### Chi dovrebbe partecipare alla prima consulenza?
 
 Serve almeno chi conosce il processo e chi può decidere le priorità.
 
 La presenza di direzione, funzione coinvolta e referente operativo evita letture parziali. Se il tema tocca dati o sistemi, può essere utile coinvolgere anche IT o chi gestisce gli strumenti.
 
 - ID: discovery-stakeholders
-- Area: Prima conversazione e metodo
+- Area: Prima consulenza e metodo
 - Audience: direzione e imprenditori
 - Search intent: orientamento iniziale
 - Need signals: decisioni ricorrenti lente, uso AI informale e non governato
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
 - Risk or limit: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### Che cosa succede dopo la prima conversazione?
+### Che cosa succede dopo la prima consulenza?
 
 Si decide se approfondire, formare, analizzare dati, costruire un prototipo o fermarsi.
 
-La conversazione non obbliga a un progetto. Serve a trasformare una domanda vaga in una scelta pratica, con perimetro, priorità, rischi e criteri di controllo più chiari.
+La consulenza non obbliga a un progetto. Serve a trasformare una domanda vaga in una scelta pratica, con perimetro, priorità, rischi e criteri di controllo più chiari.
 
 - ID: discovery-after-call
-- Area: Prima conversazione e metodo
+- Area: Prima consulenza e metodo
 - Audience: manager e responsabili di funzione
 - Search intent: scelta del percorso
 - Need signals: interesse per l'AI senza progetto definito
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
 - Risk or limit: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
+
+### Quanto tempo deve dedicare il personale, e chi deve esserci?
+
+Dipende dal percorso.
+
+Avvio operativo: un giorno in sede, con chi fa il lavoro oggi e la persona che userà la procedura. Corsi: da un modulo breve fino a 8 ore, secondo il percorso. Consulenza: direzione e responsabili dei processi; l'impegno si chiarisce nella prima consulenza.
+
+- ID: discovery-staff-time
+- Area: Prima consulenza e metodo
+- Audience: direzione e imprenditori
+- Search intent: orientamento iniziale
+- Need signals: interesse per l'AI senza progetto definito
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
+- Next step: Prima consulenza gratuita di 30 minuti
 
 
 ## Costi, tempi e ROI
@@ -326,13 +358,13 @@ Prima di stimare serve capire se si parla di formazione, diagnosi, analisi dati,
 - Related services: Consulenza manageriale AI
 - Related courses: AI Business Case & ROI Sprint
 - Risk or limit: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### Come valutare il ritorno di un progetto AI?
+### Come si capisce se l'intelligenza artificiale conviene a una PMI?
 
-Il ROI si valuta confrontando costo attuale, miglioramento possibile e azioni realmente attivabili.
+Si confronta quanto costa oggi un lavoro con quanto tempo si può liberare.
 
-Prima del modello servono baseline, KPI e responsabilità. Se l'AI produce un segnale ma nessuno può agire, il valore resta teorico; se cambia una decisione frequente, il ritorno diventa stimabile.
+Il calcolatore in home fa questo conto con cinque dati inseriti dall'azienda. Se il segnale arriva ma nessuno può agire, il valore resta teorico: il ritorno non si promette prima di conoscere processo e dati.
 
 - ID: cost-roi
 - Area: Costi, tempi e ROI
@@ -342,7 +374,7 @@ Prima del modello servono baseline, KPI e responsabilità. Se l'AI produce un se
 - Related services: Consulenza manageriale AI, Analisi dati agentica
 - Related courses: AI Business Case & ROI Sprint
 - Risk or limit: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
-- Next step: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
+- Next step: Calcolatore di valore · AI Business Case & ROI Sprint
 
 ### Quanto tempo serve per vedere un primo risultato?
 
@@ -358,7 +390,7 @@ Il risultato iniziale può essere mappa, policy, corso adattato, test sui dati o
 - Related services: Consulenza manageriale AI
 - Related courses: AI Workflow Redesign Lab
 - Risk or limit: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Si può iniziare con un progetto piccolo?
 
@@ -374,7 +406,7 @@ Un caso piccolo permette di verificare dati, responsabilità e valore senza crea
 - Related services: Consulenza manageriale AI
 - Related courses: AI Business Case & ROI Sprint
 - Risk or limit: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Come ridurre il rischio di spendere su un progetto AI sbagliato?
 
@@ -411,11 +443,11 @@ La pulizia perfetta raramente esiste all'inizio. Il primo lavoro può essere val
 - Risk or limit: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
 - Next step: Valutare un'analisi dati agentica se serve capire se i dati bastano, prima di costruire.
 
-### L'AI può lavorare anche su documenti, email e procedure?
+### Si può avere un assistente che risponde sui documenti aziendali?
 
-Sì, molti casi partono da materiali testuali già presenti in azienda.
+Sì, se le fonti sono chiare e una persona controlla le risposte.
 
-Contratti, manuali, ticket, email e procedure possono diventare ricerca, sintesi, controlli o bozze. Servono però fonti chiare, permessi, revisione umana e confini su cosa l'AI può o non può fare.
+Per chi lavora sui documenti c'è un corso che insegna a leggerli, classificarli e ritrovarli. Per i team tecnici c'è un percorso sui sistemi che rispondono citando i documenti aziendali.
 
 - ID: data-documents
 - Area: Dati, documenti e privacy
@@ -425,7 +457,7 @@ Contratti, manuali, ticket, email e procedure possono diventare ricerca, sintesi
 - Related services: Software tecnico AI
 - Related courses: Corso AI: gestire i documenti con AI, Ricerca semantica e knowledge base AI
 - Risk or limit: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
-- Next step: Usare l'Atlante per riconoscere pattern simili prima di definire il progetto.
+- Next step: Corso: gestire i documenti con AI · RAG Engineering
 
 ### Come evitare rischi privacy con l'AI?
 
@@ -474,6 +506,38 @@ Non sempre si costruisce un modello. A volte il lavoro migliore è definire una 
 - Related courses: AI Business Case & ROI Sprint
 - Risk or limit: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
 - Next step: Valutare un'analisi dati agentica se serve capire se i dati bastano, prima di costruire.
+
+### Si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale?
+
+Sì.
+
+Dalla mail e dai PDF di richiesta si compone una bozza di offerta sul modello dell'azienda, con l'elenco di ciò che manca. Prezzo, sconto e invio restano a chi vende, che rilegge prima di inviare.
+
+- ID: data-quotes-from-email
+- Area: Dati, documenti e privacy
+- Audience: manager e responsabili di funzione
+- Search intent: valutazione operativa
+- Need signals: lavoro manuale ripetitivo
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
+- Next step: Offerte e listini da posta e file
+
+### Si può usare l'intelligenza artificiale sui fogli Excel che l'azienda usa già?
+
+Sì, senza cambiare gestionale.
+
+Se il foglio è lo stesso report rifatto a mano ogni mese da un export, resta una procedura che lo rigenera: Avvio operativo, report da export Excel. Se invece il foglio non risponde a una domanda sui dati, per esempio perché calano le vendite, serve un'analisi: Analisi dati agentica. Quando serve un collegamento permanente ai sistemi, è software tecnico.
+
+- ID: data-excel-sheets
+- Area: Dati, documenti e privacy
+- Audience: manager e responsabili di funzione
+- Search intent: valutazione operativa
+- Need signals: lavoro manuale ripetitivo, software, fogli o sistemi fragili
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 
 ## Consulenza manageriale AI
@@ -558,6 +622,22 @@ Una policy utile non è un documento astratto: definisce casi ammessi, dati viet
 - Risk or limit: Senza sponsor interno e decisioni reali, la consulenza resta una mappa non applicata.
 - Next step: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
+### Come si sceglie un consulente di intelligenza artificiale per una PMI?
+
+Con quattro domande.
+
+Parte da un processo o da uno strumento? Dice per iscritto che cosa resta in azienda? Accetta di dire «qui non conviene»? Vende licenze o competenze? Le risposte si verificano già nella prima consulenza.
+
+- ID: consulting-choose-consultant
+- Area: Consulenza manageriale AI
+- Audience: direzione e imprenditori
+- Search intent: scelta del percorso
+- Need signals: interesse per l'AI senza progetto definito
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Senza sponsor interno e decisioni reali, la consulenza resta una mappa non applicata.
+- Next step: Consulenza manageriale AI
+
 
 ## Formazione e corsi AI
 
@@ -641,6 +721,22 @@ La priorità non è formare tutti subito. È creare un nucleo che sappia riconos
 - Risk or limit: Un corso generico non cambia il lavoro se esempi, ruoli e regole restano lontani dal contesto.
 - Next step: Scegliere un corso o laboratorio se il bisogno principale è trasferire metodo al team.
 
+### Si può fare un corso di intelligenza artificiale in azienda, a Torino o nel resto d'Italia?
+
+Sì.
+
+Nelle aziende di Torino e del Piemonte il corso si tiene in sede. Fuori dal Piemonte, il corso si tiene in sede o si segue da remoto. Ogni corso è adattato ai processi e ai materiali dell'azienda.
+
+- ID: training-on-site
+- Area: Formazione e corsi AI
+- Audience: direzione e imprenditori
+- Search intent: orientamento iniziale
+- Need signals: competenze AI non allineate tra ruoli
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Un corso generico non cambia il lavoro se esempi, ruoli e regole restano lontani dal contesto.
+- Next step: Corsi AI per aziende
+
 
 ## Analisi dati agentica
 
@@ -723,6 +819,22 @@ L'analisi può ordinare priorità, proporre segnali e spiegare limiti. La decisi
 - Related courses: AI Output Quality & Human Review
 - Risk or limit: Se il dato non contiene segnale, forzare il modello produce costi e false certezze.
 - Next step: Valutare un'analisi dati agentica se serve capire se i dati bastano, prima di costruire.
+
+### Si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti?
+
+Sì, partendo dai dati già disponibili e da una decisione da migliorare.
+
+L'analisi cerca un segnale, dice che cosa dice e che cosa non dice. Il risultato può anche essere «i dati non bastano», con l'elenco di che cosa manca: è il modo più economico di evitare un progetto sbagliato.
+
+- ID: data-analysis-erp-data
+- Area: Analisi dati agentica
+- Audience: manager e responsabili di funzione
+- Search intent: scelta del percorso
+- Need signals: dati disponibili ma non ancora valutati
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Se il dato non contiene segnale, forzare il modello produce costi e false certezze.
+- Next step: Analisi dati agentica
 
 
 ## Software su misura e automazioni
@@ -872,7 +984,23 @@ Se manca una scelta manageriale serve consulenza; se manca competenza serve form
 - Related services: Atlante applicazioni AI
 - Related courses: AI Workflow Redesign Lab
 - Risk or limit: Un pattern pubblico non va trattato come promessa standard o soluzione pronta.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
+
+### Funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico?
+
+Sì: cambia il documento, non il metodo.
+
+In produzione, un esempio è il controllo fra ordine, conferma e documento di trasporto. In un'impresa edile, il plico di documenti che clienti e gare chiedono ogni volta. In uno studio tecnico, i programmi di calcolo e i dati vecchi da rendere leggibili.
+
+- ID: atlas-sectors
+- Area: Atlante applicazioni AI
+- Audience: direzione e imprenditori
+- Search intent: orientamento iniziale
+- Need signals: interesse per l'AI senza progetto definito
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Un pattern pubblico non va trattato come promessa standard o soluzione pronta.
+- Next step: Atlante delle applicazioni AI · Avvio operativo · Software tecnico
 
 
 ## Regole, rischi e controllo da parte di una persona
@@ -940,6 +1068,38 @@ La qualità non si valuta a impressione. Vanno definiti fonte, tono, completezza
 - Related courses: AI Output Quality & Human Review
 - Risk or limit: Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.
 - Next step: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
+
+### Esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti?
+
+Dal 2 febbraio 2025 l'AI Act chiede alle imprese che usano sistemi di intelligenza artificiale di adottare misure per sostenere l'alfabetizzazione del personale.
+
+Dopo la modifica di luglio 2026 non è richiesto un livello specifico per ogni persona. Dal 2 agosto 2026 vigilano le autorità nazionali. Un corso in azienda è un modo di adottare queste misure.
+
+- ID: governance-ai-act-training
+- Area: Regole, rischi e controllo da parte di una persona
+- Audience: direzione e imprenditori
+- Search intent: gestione del rischio
+- Need signals: competenze AI non allineate tra ruoli
+- Related services: nessuno
+- Related courses: Role-Based AI Literacy & Responsible Use
+- Risk or limit: Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.
+- Next step: Corso di alfabetizzazione AI per ruoli
+
+### La governance dell'intelligenza artificiale serve anche a una piccola azienda?
+
+Sì, in forma leggera: regole d'uso scritte, chi decide, che cosa non si fa con l'intelligenza artificiale.
+
+Serve soprattutto quando qualcuno usa già strumenti personali senza una regola sui dati. Si costruisce con la consulenza o si impara in un corso.
+
+- ID: governance-small-company
+- Area: Regole, rischi e controllo da parte di una persona
+- Audience: direzione e imprenditori
+- Search intent: gestione del rischio
+- Need signals: uso AI informale e non governato
+- Related services: nessuno
+- Related courses: nessuno
+- Risk or limit: Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.
+- Next step: Consulenza manageriale AI · Corso AI Governance operativa
 
 
 ## Far usare l'AI in azienda, senza iniziative isolate
@@ -1013,9 +1173,9 @@ Dopo la formazione conviene raccogliere processi candidati, scegliere due o tre 
 
 ### Quando serve consulenza e quando basta un corso?
 
-Serve consulenza se bisogna decidere strategia; basta un corso se serve trasferire metodo.
+Serve consulenza se bisogna decidere priorità e regole; basta un corso se serve dare un metodo comune alle persone.
 
-Se il problema è scegliere priorità, governance e roadmap, serve consulenza. Se il perimetro è chiaro e il bisogno è far lavorare meglio le persone, il corso può essere il passo giusto.
+C'è un terzo caso: se il lavoro da alleggerire è già chiaro e si ripete, basta Avvio operativo, un giorno in sede.
 
 - ID: routing-consulting-course
 - Area: Scegliere il percorso giusto
@@ -1025,7 +1185,7 @@ Se il problema è scegliere priorità, governance e roadmap, serve consulenza. S
 - Related services: Consulenza manageriale AI
 - Related courses: Role-Based AI Literacy & Responsible Use
 - Risk or limit: Scegliere il formato sbagliato aumenta costi, frustrazione e aspettative non governate.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Consulenza · Corsi · Avvio operativo
 
 ### Quando fare analisi dati e quando sviluppare software?
 
@@ -1041,7 +1201,7 @@ Se non è chiaro che i dati contengano valore, partire dall'analisi. Se il valor
 - Related services: Analisi dati agentica, Software tecnico AI
 - Related courses: AI Business Case & ROI Sprint
 - Risk or limit: Scegliere il formato sbagliato aumenta costi, frustrazione e aspettative non governate.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Quando usare la FAQ e quando usare l'Atlante?
 
@@ -1149,7 +1309,7 @@ Quando il caso tocca obblighi legali, fiscali, medici, finanziari o di sicurezza
 
 È sufficiente scrivere a dtr@ar-tik.com con processo, obiettivo e vincoli principali.
 
-Il messaggio può essere breve: area aziendale, problema, materiali disponibili, persone coinvolte e urgenza. La prima risposta serve a capire se ha senso una conversazione di diagnosi.
+Il messaggio può essere breve: area aziendale, problema, materiali disponibili, persone coinvolte e urgenza. La prima risposta serve a capire se ha senso una consulenza di diagnosi.
 
 - ID: contact-write
 - Area: Prima di contattare Artik Lab
@@ -1159,7 +1319,7 @@ Il messaggio può essere breve: area aziendale, problema, materiali disponibili,
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
 - Risk or limit: Un primo scambio senza contesto produce risposte generiche e meno utili.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Serve avere già un documento di progetto?
 
@@ -1175,9 +1335,9 @@ Un documento strutturato aiuta, ma non è indispensabile. È più importante chi
 - Related services: Consulenza manageriale AI
 - Related courses: AI Workflow Redesign Lab
 - Risk or limit: Un primo scambio senza contesto produce risposte generiche e meno utili.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### La prima conversazione può essere in più lingue?
+### La prima consulenza può essere in più lingue?
 
 Sì, il sito e i materiali pubblici coprono italiano, inglese, spagnolo, francese e portoghese brasiliano.
 
@@ -1191,13 +1351,13 @@ La lingua operativa si concorda in base alle persone coinvolte. La coerenza tra 
 - Related services: Consulenza manageriale AI
 - Related courses: nessuno
 - Risk or limit: Un primo scambio senza contesto produce risposte generiche e meno utili.
-- Next step: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+- Next step: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Che cosa fare se l'azienda non è pronta a contattare Artik Lab?
 
 Può iniziare leggendo l'Atlante, questa FAQ e il catalogo corsi.
 
-Se il bisogno è ancora confuso, conviene raccogliere esempi interni, segnare domande ricorrenti e identificare un processo con costo visibile. Questo rende più concreta la conversazione successiva.
+Se il bisogno è ancora confuso, conviene raccogliere esempi interni, segnare domande ricorrenti e identificare un processo con costo visibile. Questo rende più concreta la prima consulenza.
 
 - ID: contact-not-ready
 - Area: Prima di contattare Artik Lab

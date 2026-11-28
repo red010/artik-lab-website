@@ -2,7 +2,9 @@
 
 Artik Lab aiuta imprese e funzioni aziendali a scegliere, governare e realizzare il primo uso utile dell'AI: mappatura dei processi, business case, formazione dei team, analisi dati e prototipi controllati.
 
-Il modo più semplice per iniziare: una prima call di 30 minuti gratuita per individuare le vostre necessità più urgenti.
+Piccole e medie imprese, da Torino e dal Piemonte a tutta Italia: [intelligenza artificiale per le PMI](https://ar-tik.com/intelligenza-artificiale-pmi.md).
+
+Il modo più semplice per iniziare: una prima call gratuita di 30 minuti per individuare le priorità dell'azienda.
 
 ## L’AI resta in azienda come competenza e processo, non come licenza da comprare.
 
@@ -124,7 +126,7 @@ Sì. Ogni pagina contiene testo nel sorgente HTML, JSON-LD coerente, mirror Mark
 
 ## Tre modi per cominciare
 
-- Parlare del caso: una prima conversazione gratuita di 30 minuti. Oggetto della mail: [Prima conversazione] Domanda da ar-tik.com.
+- Parlare del caso: una prima consulenza gratuita di 30 minuti. Oggetto della mail: [Prima consulenza] Domanda da ar-tik.com.
 - Provare un giorno in sede: il parere di Avvio operativo (https://ar-tik.com/avvio-operativo/index.md).
 - Portare il file dati del mese: l'analisi dice se i dati bastano. Oggetto della mail: [Analisi dati] Estratto da valutare.
 

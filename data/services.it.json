@@ -1,6 +1,6 @@
 {
   "$schema": "https://ar-tik.com/data/schemas/services-catalog.schema.json",
-  "generatedAt": "2026-10-21",
+  "generatedAt": "2026-11-28",
   "publisher": "Artik Lab s.r.l.",
   "canonicalDomain": "https://ar-tik.com",
   "locale": "it",
@@ -53,6 +53,18 @@
         "html": "https://ar-tik.com/analisi-previsionale-comunita-energetiche.html",
         "markdown": "https://ar-tik.com/analisi-previsionale-comunita-energetiche.md",
         "dossier": "https://ar-tik.com/analisi-previsionale-comunita-energetiche-dossier.md"
+      }
+    },
+    {
+      "id": "ai-for-smes",
+      "type": "landing",
+      "locale": "it",
+      "language": "it",
+      "title": "Intelligenza artificiale per le PMI",
+      "description": "Corsi in azienda, consulenza e Avvio operativo per piccole e medie imprese che vogliono usare l'intelligenza artificiale su un lavoro preciso. Artik Lab ha sede a Torino e lavora nelle aziende del Piemonte e del resto d'Italia.",
+      "urls": {
+        "html": "https://ar-tik.com/intelligenza-artificiale-pmi.html",
+        "markdown": "https://ar-tik.com/intelligenza-artificiale-pmi.md"
       }
     },
     {

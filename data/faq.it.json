@@ -1,6 +1,6 @@
 {
   "$schema": "https://ar-tik.com/data/schemas/faq-repertoire.schema.json",
-  "generatedAt": "2026-10-21",
+  "generatedAt": "2026-11-28",
   "publisher": "Artik Lab s.r.l.",
   "canonicalDomain": "https://ar-tik.com",
   "locale": "it",
@@ -18,7 +18,7 @@
       "id": "objections",
       "label": "Dubbi prima di scrivere: costo, dati, tempi",
       "hint": "Risposte brevi su costo, dati, tempi e incentivi, prima di scrivere.",
-      "faqCount": 7
+      "faqCount": 8
     },
     {
       "id": "start",
@@ -28,9 +28,9 @@
     },
     {
       "id": "discovery",
-      "label": "Prima conversazione e metodo",
+      "label": "Prima consulenza e metodo",
       "hint": "Cosa succede prima di scegliere consulenza, corso, analisi o software.",
-      "faqCount": 5
+      "faqCount": 6
     },
     {
       "id": "costs",
@@ -42,25 +42,25 @@
       "id": "data_privacy",
       "label": "Dati, documenti e privacy",
       "hint": "Quando servono dati, come prepararli e quali controlli rispettare.",
-      "faqCount": 5
+      "faqCount": 7
     },
     {
       "id": "consulting",
       "label": "Consulenza manageriale AI",
       "hint": "Domande su regole, priorità, percorsi e chi decide in azienda.",
-      "faqCount": 5
+      "faqCount": 6
     },
     {
       "id": "training",
       "label": "Formazione e corsi AI",
       "hint": "Quando trasferire competenze a manager, team e funzioni aziendali.",
-      "faqCount": 5
+      "faqCount": 6
     },
     {
       "id": "data_analysis",
       "label": "Analisi dati agentica",
       "hint": "Quando serve capire se i dati già disponibili contengono informazioni di valore.",
-      "faqCount": 5
+      "faqCount": 6
     },
     {
       "id": "software",
@@ -72,13 +72,13 @@
       "id": "atlas",
       "label": "Atlante applicazioni AI",
       "hint": "Come usare gli esempi senza leggerli come prodotti già pronti.",
-      "faqCount": 4
+      "faqCount": 5
     },
     {
       "id": "governance",
       "label": "Regole, rischi e controllo da parte di una persona",
       "hint": "Responsabilità, policy, controlli e limiti operativi dell'AI.",
-      "faqCount": 4
+      "faqCount": 6
     },
     {
       "id": "adoption",
@@ -113,7 +113,7 @@
       "category": "objections",
       "categoryLabel": "Dubbi prima di scrivere: costo, dati, tempi",
       "question": "Quanto costa?",
-      "shortAnswer": "La proposta arriva dopo il parere o dopo la prima conversazione.",
+      "shortAnswer": "La proposta arriva dopo il parere o dopo la prima consulenza.",
       "detailedAnswer": "In queste pagine non c'è un listino.",
       "audience": "direzione e imprenditori",
       "searchIntent": "scelta del percorso",
@@ -147,8 +147,8 @@
         "operations"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-cost",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quanto costa?",
@@ -191,8 +191,8 @@
         "data"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-data",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Dove stanno i dati durante il lavoro?",
@@ -235,7 +235,7 @@
         "governance"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
       "nextStep": "Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-software",
@@ -287,8 +287,8 @@
         "training"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-course-done",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Ho già fatto un corso sull'IA. Serve ancora?",
@@ -304,7 +304,7 @@
       "categoryLabel": "Dubbi prima di scrivere: costo, dati, tempi",
       "question": "Quando si vede qualcosa di concreto?",
       "shortAnswer": "Avvio operativo: un giorno in sede.",
-      "detailedAnswer": "Analisi: dopo l'estratto concordato. Prima conversazione: 30 minuti, gratuita.",
+      "detailedAnswer": "Analisi: dopo l'estratto concordato. Prima consulenza: 30 minuti, gratuita.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
@@ -331,8 +331,8 @@
         "operations"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-timing",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quando si vede qualcosa di concreto?",
@@ -375,8 +375,8 @@
         "governance"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-incentives",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si può usare un incentivo o un fondo per questo lavoro?",
@@ -419,8 +419,8 @@
         "operations"
       ],
       "relatedFaqIds": [],
-      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-capacity",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quante attività si possono fare, una dopo l'altra?",
@@ -429,20 +429,60 @@
       }
     },
     {
+      "id": "objection-one-day",
+      "locale": "it",
+      "language": "it",
+      "category": "objections",
+      "categoryLabel": "Dubbi prima di scrivere: costo, dati, tempi",
+      "question": "Che cosa si può automatizzare in un giorno, e che cosa no?",
+      "shortAnswer": "In un giorno si porta fino in fondo un lavoro solo: un'offerta da una mail, un plico di documenti, un report da un export Excel.",
+      "detailedAnswer": "Resta una procedura scritta, sui file dell'azienda. Il lavoro è finito quando una persona la usa sui file veri, la settimana dopo. Non resta un software, né un collegamento al gestionale, né un sistema che invia da solo.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "scelta del percorso",
+      "searchQueries": [
+        "Che cosa si può automatizzare in un giorno, e che cosa no?",
+        "che cosa si può automatizzare in un giorno, e che cosa no",
+        "Dubbi prima di scrivere: costo, dati, tempi che cosa si può automatizzare in un giorno, e che cosa no"
+      ],
+      "needSignals": [
+        "lavoro manuale ripetitivo"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.",
+      "nextStep": "Avvio operativo",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#objection-one-day",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Che cosa si può automatizzare in un giorno, e che cosa no?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Che cosa si può automatizzare in un giorno, e che cosa no?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Avvio operativo",
+          "url": "https://ar-tik.com/avvio-operativo/"
+        }
+      ]
+    },
+    {
       "id": "start-without-project",
       "locale": "it",
       "language": "it",
       "category": "start",
       "categoryLabel": "Da dove iniziare",
-      "question": "Da dove conviene partire se l'azienda non ha ancora un progetto AI definito?",
-      "shortAnswer": "Conviene partire da un processo, non da uno strumento.",
-      "detailedAnswer": "Il primo lavoro è scegliere una decisione ricorrente, un costo visibile o un rischio che vale la pena ridurre. La prima conversazione serve a capire se il passo corretto è consulenza, corso, analisi dati o prototipo controllato.",
+      "question": "Da dove comincia una PMI che vuole usare l'intelligenza artificiale?",
+      "shortAnswer": "Da un lavoro, non da uno strumento.",
+      "detailedAnswer": "Si sceglie un compito che si ripete, una decisione che arriva tardi o un costo visibile. Se il lavoro è chiaro, si parte da Avvio operativo; se non lo è, da un corso o dalla consulenza.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
-        "Da dove conviene partire se l'azienda non ha ancora un progetto AI definito?",
-        "da dove conviene partire se l'azienda non ha ancora un progetto ai definito",
-        "Da dove iniziare da dove conviene partire se l'azienda non ha ancora un progetto ai definito"
+        "Da dove comincia una PMI che vuole usare l'intelligenza artificiale?",
+        "da dove comincia una pmi che vuole usare l'intelligenza artificiale",
+        "Da dove iniziare da dove comincia una pmi che vuole usare l'intelligenza artificiale"
       ],
       "needSignals": [
         "interesse per l'AI senza progetto definito",
@@ -473,13 +513,25 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Partire dal modello o dal tool crea spesso prove isolate senza ritorno misurabile.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Prima consulenza gratuita di 30 minuti",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#start-without-project",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Da dove conviene partire se l'azienda non ha ancora un progetto AI definito?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Da dove conviene partire se l'azienda non ha ancora un progetto AI definito?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Da dove comincia una PMI che vuole usare l'intelligenza artificiale?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Da dove comincia una PMI che vuole usare l'intelligenza artificiale?",
         "json": "https://ar-tik.com/data/faq.it.json"
-      }
+      },
+      "nextStepLinks": [
+        {
+          "title": "Prima consulenza gratuita di 30 minuti",
+          "url": "mailto:dtr@ar-tik.com?subject=%5BPrima%20consulenza%5D%20Domanda%20da%20ar-tik.com"
+        }
+      ],
+      "relatedPages": [
+        {
+          "title": "da dove parte una PMI con l'intelligenza artificiale",
+          "url": "https://ar-tik.com/intelligenza-artificiale-pmi.html"
+        }
+      ]
     },
     {
       "id": "start-first-process",
@@ -526,7 +578,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Partire dal modello o dal tool crea spesso prove isolate senza ritorno misurabile.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#start-first-process",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Come scegliere il primo processo da migliorare con l'AI?",
@@ -704,16 +756,16 @@
       "locale": "it",
       "language": "it",
       "category": "discovery",
-      "categoryLabel": "Prima conversazione e metodo",
-      "question": "Che cosa preparare per la prima conversazione?",
+      "categoryLabel": "Prima consulenza e metodo",
+      "question": "Che cosa preparare per la prima consulenza?",
       "shortAnswer": "È utile preparare un processo, un esempio di materiale e una decisione da migliorare.",
       "detailedAnswer": "Non servono documenti perfetti. Bastano contesto, vincoli, ruoli coinvolti, dati disponibili e una descrizione di cosa oggi richiede troppo tempo o genera rischio.",
       "audience": "manager e responsabili di funzione",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
-        "Che cosa preparare per la prima conversazione?",
-        "che cosa preparare per la prima conversazione",
-        "Prima conversazione e metodo che cosa preparare per la prima conversazione"
+        "Che cosa preparare per la prima consulenza?",
+        "che cosa preparare per la prima consulenza",
+        "Prima consulenza e metodo che cosa preparare per la prima consulenza"
       ],
       "needSignals": [
         "interesse per l'AI senza progetto definito",
@@ -744,11 +796,11 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#discovery-prepare",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Che cosa preparare per la prima conversazione?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Che cosa preparare per la prima conversazione?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Che cosa preparare per la prima consulenza?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Che cosa preparare per la prima consulenza?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
     },
@@ -757,16 +809,16 @@
       "locale": "it",
       "language": "it",
       "category": "discovery",
-      "categoryLabel": "Prima conversazione e metodo",
-      "question": "Quanto dura la prima conversazione?",
+      "categoryLabel": "Prima consulenza e metodo",
+      "question": "Quanto dura la prima consulenza?",
       "shortAnswer": "Trenta minuti, gratuiti, per capire il perimetro iniziale.",
-      "detailedAnswer": "L'obiettivo non è risolvere tutto nell'incontro, ma distinguere bisogno, vincoli e prossimo passo. Dopo la conversazione può emergere una proposta di corso, consulenza, analisi dati o prototipo.",
+      "detailedAnswer": "L'obiettivo non è risolvere tutto nell'incontro, ma distinguere bisogno, vincoli e prossimo passo. Dopo la consulenza può emergere una proposta di corso, consulenza, analisi dati o prototipo.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
-        "Quanto dura la prima conversazione?",
-        "quanto dura la prima conversazione",
-        "Prima conversazione e metodo quanto dura la prima conversazione"
+        "Quanto dura la prima consulenza?",
+        "quanto dura la prima consulenza",
+        "Prima consulenza e metodo quanto dura la prima consulenza"
       ],
       "needSignals": [
         "interesse per l'AI senza progetto definito"
@@ -788,11 +840,11 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#discovery-duration",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quanto dura la prima conversazione?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Quanto dura la prima conversazione?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quanto dura la prima consulenza?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Quanto dura la prima consulenza?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
     },
@@ -801,7 +853,7 @@
       "locale": "it",
       "language": "it",
       "category": "discovery",
-      "categoryLabel": "Prima conversazione e metodo",
+      "categoryLabel": "Prima consulenza e metodo",
       "question": "Che cosa esce dalla diagnosi iniziale?",
       "shortAnswer": "Esce un'indicazione sul formato più sensato e sui rischi da governare.",
       "detailedAnswer": "La diagnosi può indicare formazione, mappa opportunità, verifica dati, prototipo tecnico o stop temporaneo. Il valore è evitare un investimento sbagliato prima di impegnare tempo e budget.",
@@ -810,7 +862,7 @@
       "searchQueries": [
         "Che cosa esce dalla diagnosi iniziale?",
         "che cosa esce dalla diagnosi iniziale",
-        "Prima conversazione e metodo che cosa esce dalla diagnosi iniziale"
+        "Prima consulenza e metodo che cosa esce dalla diagnosi iniziale"
       ],
       "needSignals": [
         "interesse per l'AI senza progetto definito",
@@ -846,16 +898,16 @@
       "locale": "it",
       "language": "it",
       "category": "discovery",
-      "categoryLabel": "Prima conversazione e metodo",
-      "question": "Chi dovrebbe partecipare alla prima conversazione?",
+      "categoryLabel": "Prima consulenza e metodo",
+      "question": "Chi dovrebbe partecipare alla prima consulenza?",
       "shortAnswer": "Serve almeno chi conosce il processo e chi può decidere le priorità.",
       "detailedAnswer": "La presenza di direzione, funzione coinvolta e referente operativo evita letture parziali. Se il tema tocca dati o sistemi, può essere utile coinvolgere anche IT o chi gestisce gli strumenti.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
-        "Chi dovrebbe partecipare alla prima conversazione?",
-        "chi dovrebbe partecipare alla prima conversazione",
-        "Prima conversazione e metodo chi dovrebbe partecipare alla prima conversazione"
+        "Chi dovrebbe partecipare alla prima consulenza?",
+        "chi dovrebbe partecipare alla prima consulenza",
+        "Prima consulenza e metodo chi dovrebbe partecipare alla prima consulenza"
       ],
       "needSignals": [
         "decisioni ricorrenti lente",
@@ -878,11 +930,11 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#discovery-stakeholders",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Chi dovrebbe partecipare alla prima conversazione?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Chi dovrebbe partecipare alla prima conversazione?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Chi dovrebbe partecipare alla prima consulenza?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Chi dovrebbe partecipare alla prima consulenza?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
     },
@@ -891,16 +943,16 @@
       "locale": "it",
       "language": "it",
       "category": "discovery",
-      "categoryLabel": "Prima conversazione e metodo",
-      "question": "Che cosa succede dopo la prima conversazione?",
+      "categoryLabel": "Prima consulenza e metodo",
+      "question": "Che cosa succede dopo la prima consulenza?",
       "shortAnswer": "Si decide se approfondire, formare, analizzare dati, costruire un prototipo o fermarsi.",
-      "detailedAnswer": "La conversazione non obbliga a un progetto. Serve a trasformare una domanda vaga in una scelta pratica, con perimetro, priorità, rischi e criteri di controllo più chiari.",
+      "detailedAnswer": "La consulenza non obbliga a un progetto. Serve a trasformare una domanda vaga in una scelta pratica, con perimetro, priorità, rischi e criteri di controllo più chiari.",
       "audience": "manager e responsabili di funzione",
       "searchIntent": "scelta del percorso",
       "searchQueries": [
-        "Che cosa succede dopo la prima conversazione?",
-        "che cosa succede dopo la prima conversazione",
-        "Prima conversazione e metodo che cosa succede dopo la prima conversazione"
+        "Che cosa succede dopo la prima consulenza?",
+        "che cosa succede dopo la prima consulenza",
+        "Prima consulenza e metodo che cosa succede dopo la prima consulenza"
       ],
       "needSignals": [
         "interesse per l'AI senza progetto definito"
@@ -922,13 +974,53 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#discovery-after-call",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Che cosa succede dopo la prima conversazione?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Che cosa succede dopo la prima conversazione?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Che cosa succede dopo la prima consulenza?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Che cosa succede dopo la prima consulenza?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
+    },
+    {
+      "id": "discovery-staff-time",
+      "locale": "it",
+      "language": "it",
+      "category": "discovery",
+      "categoryLabel": "Prima consulenza e metodo",
+      "question": "Quanto tempo deve dedicare il personale, e chi deve esserci?",
+      "shortAnswer": "Dipende dal percorso.",
+      "detailedAnswer": "Avvio operativo: un giorno in sede, con chi fa il lavoro oggi e la persona che userà la procedura. Corsi: da un modulo breve fino a 8 ore, secondo il percorso. Consulenza: direzione e responsabili dei processi; l'impegno si chiarisce nella prima consulenza.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "orientamento iniziale",
+      "searchQueries": [
+        "Quanto tempo deve dedicare il personale, e chi deve esserci?",
+        "quanto tempo deve dedicare il personale, e chi deve esserci",
+        "Prima consulenza e metodo quanto tempo deve dedicare il personale, e chi deve esserci"
+      ],
+      "needSignals": [
+        "interesse per l'AI senza progetto definito"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.",
+      "nextStep": "Prima consulenza gratuita di 30 minuti",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#discovery-staff-time",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quanto tempo deve dedicare il personale, e chi deve esserci?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Quanto tempo deve dedicare il personale, e chi deve esserci?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Prima consulenza gratuita di 30 minuti",
+          "url": "mailto:dtr@ar-tik.com?subject=%5BPrima%20consulenza%5D%20Domanda%20da%20ar-tik.com"
+        }
+      ]
     },
     {
       "id": "cost-ai-project",
@@ -974,7 +1066,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#cost-ai-project",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quanto costa un progetto AI?",
@@ -988,15 +1080,15 @@
       "language": "it",
       "category": "costs",
       "categoryLabel": "Costi, tempi e ROI",
-      "question": "Come valutare il ritorno di un progetto AI?",
-      "shortAnswer": "Il ROI si valuta confrontando costo attuale, miglioramento possibile e azioni realmente attivabili.",
-      "detailedAnswer": "Prima del modello servono baseline, KPI e responsabilità. Se l'AI produce un segnale ma nessuno può agire, il valore resta teorico; se cambia una decisione frequente, il ritorno diventa stimabile.",
+      "question": "Come si capisce se l'intelligenza artificiale conviene a una PMI?",
+      "shortAnswer": "Si confronta quanto costa oggi un lavoro con quanto tempo si può liberare.",
+      "detailedAnswer": "Il calcolatore in home fa questo conto con cinque dati inseriti dall'azienda. Se il segnale arriva ma nessuno può agire, il valore resta teorico: il ritorno non si promette prima di conoscere processo e dati.",
       "audience": "direzione e imprenditori",
       "searchIntent": "scelta del percorso",
       "searchQueries": [
-        "Come valutare il ritorno di un progetto AI?",
-        "come valutare il ritorno di un progetto ai",
-        "Costi, tempi e ROI come valutare il ritorno di un progetto ai"
+        "Come si capisce se l'intelligenza artificiale conviene a una PMI?",
+        "come si capisce se l'intelligenza artificiale conviene a una pmi",
+        "Costi, tempi e ROI come si capisce se l'intelligenza artificiale conviene a una pmi"
       ],
       "needSignals": [
         "decisioni ricorrenti lente",
@@ -1033,13 +1125,23 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.",
-      "nextStep": "Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.",
+      "nextStep": "Calcolatore di valore · AI Business Case & ROI Sprint",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#cost-roi",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Come valutare il ritorno di un progetto AI?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Come valutare il ritorno di un progetto AI?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Come si capisce se l'intelligenza artificiale conviene a una PMI?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Come si capisce se l'intelligenza artificiale conviene a una PMI?",
         "json": "https://ar-tik.com/data/faq.it.json"
-      }
+      },
+      "nextStepLinks": [
+        {
+          "title": "Calcolatore di valore",
+          "url": "https://ar-tik.com/#valore"
+        },
+        {
+          "title": "AI Business Case & ROI Sprint",
+          "url": "https://ar-tik.com/corsi/ai-business-case-roi.html"
+        }
+      ]
     },
     {
       "id": "cost-timing",
@@ -1086,7 +1188,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#cost-timing",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quanto tempo serve per vedere un primo risultato?",
@@ -1138,7 +1240,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#cost-small-start",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si può iniziare con un progetto piccolo?",
@@ -1257,15 +1359,15 @@
       "language": "it",
       "category": "data_privacy",
       "categoryLabel": "Dati, documenti e privacy",
-      "question": "L'AI può lavorare anche su documenti, email e procedure?",
-      "shortAnswer": "Sì, molti casi partono da materiali testuali già presenti in azienda.",
-      "detailedAnswer": "Contratti, manuali, ticket, email e procedure possono diventare ricerca, sintesi, controlli o bozze. Servono però fonti chiare, permessi, revisione umana e confini su cosa l'AI può o non può fare.",
+      "question": "Si può avere un assistente che risponde sui documenti aziendali?",
+      "shortAnswer": "Sì, se le fonti sono chiare e una persona controlla le risposte.",
+      "detailedAnswer": "Per chi lavora sui documenti c'è un corso che insegna a leggerli, classificarli e ritrovarli. Per i team tecnici c'è un percorso sui sistemi che rispondono citando i documenti aziendali.",
       "audience": "manager e responsabili di funzione",
       "searchIntent": "valutazione operativa",
       "searchQueries": [
-        "L'AI può lavorare anche su documenti, email e procedure?",
-        "l'ai può lavorare anche su documenti, email e procedure",
-        "Dati, documenti e privacy l'ai può lavorare anche su documenti, email e procedure"
+        "Si può avere un assistente che risponde sui documenti aziendali?",
+        "si può avere un assistente che risponde sui documenti aziendali",
+        "Dati, documenti e privacy si può avere un assistente che risponde sui documenti aziendali"
       ],
       "needSignals": [
         "lavoro manuale ripetitivo",
@@ -1302,13 +1404,23 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.",
-      "nextStep": "Usare l'Atlante per riconoscere pattern simili prima di definire il progetto.",
+      "nextStep": "Corso: gestire i documenti con AI · RAG Engineering",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#data-documents",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#L'AI può lavorare anche su documenti, email e procedure?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#L'AI può lavorare anche su documenti, email e procedure?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si può avere un assistente che risponde sui documenti aziendali?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Si può avere un assistente che risponde sui documenti aziendali?",
         "json": "https://ar-tik.com/data/faq.it.json"
-      }
+      },
+      "nextStepLinks": [
+        {
+          "title": "Corso: gestire i documenti con AI",
+          "url": "https://ar-tik.com/corsi/ai-documenti.html"
+        },
+        {
+          "title": "RAG Engineering",
+          "url": "https://ar-tik.com/corsi/rag-engineering.html"
+        }
+      ]
     },
     {
       "id": "data-privacy",
@@ -1467,6 +1579,95 @@
         "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Che cosa succede se i dati non bastano?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
+    },
+    {
+      "id": "data-quotes-from-email",
+      "locale": "it",
+      "language": "it",
+      "category": "data_privacy",
+      "categoryLabel": "Dati, documenti e privacy",
+      "question": "Si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale?",
+      "shortAnswer": "Sì.",
+      "detailedAnswer": "Dalla mail e dai PDF di richiesta si compone una bozza di offerta sul modello dell'azienda, con l'elenco di ciò che manca. Prezzo, sconto e invio restano a chi vende, che rilegge prima di inviare.",
+      "audience": "manager e responsabili di funzione",
+      "searchIntent": "valutazione operativa",
+      "searchQueries": [
+        "Si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale?",
+        "si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale",
+        "Dati, documenti e privacy si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale"
+      ],
+      "needSignals": [
+        "lavoro manuale ripetitivo"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.",
+      "nextStep": "Offerte e listini da posta e file",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#data-quotes-from-email",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Offerte e listini da posta e file",
+          "url": "https://ar-tik.com/avvio-operativo/offerte-da-posta.html"
+        }
+      ]
+    },
+    {
+      "id": "data-excel-sheets",
+      "locale": "it",
+      "language": "it",
+      "category": "data_privacy",
+      "categoryLabel": "Dati, documenti e privacy",
+      "question": "Si può usare l'intelligenza artificiale sui fogli Excel che l'azienda usa già?",
+      "shortAnswer": "Sì, senza cambiare gestionale.",
+      "detailedAnswer": "Se il foglio è lo stesso report rifatto a mano ogni mese da un export, resta una procedura che lo rigenera: Avvio operativo, report da export Excel. Se invece il foglio non risponde a una domanda sui dati, per esempio perché calano le vendite, serve un'analisi: Analisi dati agentica. Quando serve un collegamento permanente ai sistemi, è software tecnico.",
+      "audience": "manager e responsabili di funzione",
+      "searchIntent": "valutazione operativa",
+      "searchQueries": [
+        "Si può usare l'intelligenza artificiale sui fogli Excel che l'azienda usa già?",
+        "si può usare l'intelligenza artificiale sui fogli excel che l'azienda usa già",
+        "Dati, documenti e privacy si può usare l'intelligenza artificiale sui fogli excel che l'azienda usa già"
+      ],
+      "needSignals": [
+        "lavoro manuale ripetitivo",
+        "software, fogli o sistemi fragili"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#data-excel-sheets",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si può usare l'intelligenza artificiale sui fogli Excel che l'azienda usa già?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Si può usare l'intelligenza artificiale sui fogli Excel che l'azienda usa già?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "detailLinks": [
+        {
+          "title": "Avvio operativo, report da export Excel",
+          "url": "https://ar-tik.com/avvio-operativo/#caso-report-da-export"
+        },
+        {
+          "title": "Analisi dati agentica",
+          "url": "https://ar-tik.com/analisi-dati-agentica.html"
+        },
+        {
+          "title": "software tecnico",
+          "url": "https://ar-tik.com/sviluppo-software-tecnico-ai.html"
+        }
+      ]
     },
     {
       "id": "consulting-when",
@@ -1742,6 +1943,46 @@
         "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Quando serve una policy AI aziendale?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
+    },
+    {
+      "id": "consulting-choose-consultant",
+      "locale": "it",
+      "language": "it",
+      "category": "consulting",
+      "categoryLabel": "Consulenza manageriale AI",
+      "question": "Come si sceglie un consulente di intelligenza artificiale per una PMI?",
+      "shortAnswer": "Con quattro domande.",
+      "detailedAnswer": "Parte da un processo o da uno strumento? Dice per iscritto che cosa resta in azienda? Accetta di dire «qui non conviene»? Vende licenze o competenze? Le risposte si verificano già nella prima consulenza.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "scelta del percorso",
+      "searchQueries": [
+        "Come si sceglie un consulente di intelligenza artificiale per una PMI?",
+        "come si sceglie un consulente di intelligenza artificiale per una pmi",
+        "Consulenza manageriale AI come si sceglie un consulente di intelligenza artificiale per una pmi"
+      ],
+      "needSignals": [
+        "interesse per l'AI senza progetto definito"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Senza sponsor interno e decisioni reali, la consulenza resta una mappa non applicata.",
+      "nextStep": "Consulenza manageriale AI",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#consulting-choose-consultant",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Come si sceglie un consulente di intelligenza artificiale per una PMI?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Come si sceglie un consulente di intelligenza artificiale per una PMI?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Consulenza manageriale AI",
+          "url": "https://ar-tik.com/consulenza-manageriale-ai.html"
+        }
+      ]
     },
     {
       "id": "training-when",
@@ -2036,6 +2277,46 @@
       }
     },
     {
+      "id": "training-on-site",
+      "locale": "it",
+      "language": "it",
+      "category": "training",
+      "categoryLabel": "Formazione e corsi AI",
+      "question": "Si può fare un corso di intelligenza artificiale in azienda, a Torino o nel resto d'Italia?",
+      "shortAnswer": "Sì.",
+      "detailedAnswer": "Nelle aziende di Torino e del Piemonte il corso si tiene in sede. Fuori dal Piemonte, il corso si tiene in sede o si segue da remoto. Ogni corso è adattato ai processi e ai materiali dell'azienda.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "orientamento iniziale",
+      "searchQueries": [
+        "Si può fare un corso di intelligenza artificiale in azienda, a Torino o nel resto d'Italia?",
+        "si può fare un corso di intelligenza artificiale in azienda, a torino o nel resto d'italia",
+        "Formazione e corsi AI si può fare un corso di intelligenza artificiale in azienda, a torino o nel resto d'italia"
+      ],
+      "needSignals": [
+        "competenze AI non allineate tra ruoli"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Un corso generico non cambia il lavoro se esempi, ruoli e regole restano lontani dal contesto.",
+      "nextStep": "Corsi AI per aziende",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#training-on-site",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si può fare un corso di intelligenza artificiale in azienda, a Torino o nel resto d'Italia?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Si può fare un corso di intelligenza artificiale in azienda, a Torino o nel resto d'Italia?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Corsi AI per aziende",
+          "url": "https://ar-tik.com/corsi/"
+        }
+      ]
+    },
+    {
       "id": "data-analysis-when",
       "locale": "it",
       "language": "it",
@@ -2296,6 +2577,46 @@
         "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Le decisioni basate sui dati restano umane?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
+    },
+    {
+      "id": "data-analysis-erp-data",
+      "locale": "it",
+      "language": "it",
+      "category": "data_analysis",
+      "categoryLabel": "Analisi dati agentica",
+      "question": "Si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti?",
+      "shortAnswer": "Sì, partendo dai dati già disponibili e da una decisione da migliorare.",
+      "detailedAnswer": "L'analisi cerca un segnale, dice che cosa dice e che cosa non dice. Il risultato può anche essere «i dati non bastano», con l'elenco di che cosa manca: è il modo più economico di evitare un progetto sbagliato.",
+      "audience": "manager e responsabili di funzione",
+      "searchIntent": "scelta del percorso",
+      "searchQueries": [
+        "Si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti?",
+        "si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti",
+        "Analisi dati agentica si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti"
+      ],
+      "needSignals": [
+        "dati disponibili ma non ancora valutati"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Se il dato non contiene segnale, forzare il modello produce costi e false certezze.",
+      "nextStep": "Analisi dati agentica",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#data-analysis-erp-data",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Analisi dati agentica",
+          "url": "https://ar-tik.com/analisi-dati-agentica.html"
+        }
+      ]
     },
     {
       "id": "software-when",
@@ -2763,13 +3084,61 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Un pattern pubblico non va trattato come promessa standard o soluzione pronta.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#atlas-service-choice",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Dopo aver trovato una scheda dell'Atlante, quale servizio scegliere?",
         "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Dopo aver trovato una scheda dell'Atlante, quale servizio scegliere?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
+    },
+    {
+      "id": "atlas-sectors",
+      "locale": "it",
+      "language": "it",
+      "category": "atlas",
+      "categoryLabel": "Atlante applicazioni AI",
+      "question": "Funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico?",
+      "shortAnswer": "Sì: cambia il documento, non il metodo.",
+      "detailedAnswer": "In produzione, un esempio è il controllo fra ordine, conferma e documento di trasporto. In un'impresa edile, il plico di documenti che clienti e gare chiedono ogni volta. In uno studio tecnico, i programmi di calcolo e i dati vecchi da rendere leggibili.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "orientamento iniziale",
+      "searchQueries": [
+        "Funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico?",
+        "funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico",
+        "Atlante applicazioni AI funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico"
+      ],
+      "needSignals": [
+        "interesse per l'AI senza progetto definito"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Un pattern pubblico non va trattato come promessa standard o soluzione pronta.",
+      "nextStep": "Atlante delle applicazioni AI · Avvio operativo · Software tecnico",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#atlas-sectors",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Atlante delle applicazioni AI",
+          "url": "https://ar-tik.com/atlante-applicazioni-ai-imprese.html"
+        },
+        {
+          "title": "Avvio operativo",
+          "url": "https://ar-tik.com/avvio-operativo/#esempi"
+        },
+        {
+          "title": "Software tecnico",
+          "url": "https://ar-tik.com/sviluppo-software-tecnico-ai.html"
+        }
+      ]
     },
     {
       "id": "governance-human-review",
@@ -2988,6 +3357,108 @@
       }
     },
     {
+      "id": "governance-ai-act-training",
+      "locale": "it",
+      "language": "it",
+      "category": "governance",
+      "categoryLabel": "Regole, rischi e controllo da parte di una persona",
+      "question": "Esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti?",
+      "shortAnswer": "Dal 2 febbraio 2025 l'AI Act chiede alle imprese che usano sistemi di intelligenza artificiale di adottare misure per sostenere l'alfabetizzazione del personale.",
+      "detailedAnswer": "Dopo la modifica di luglio 2026 non è richiesto un livello specifico per ogni persona. Dal 2 agosto 2026 vigilano le autorità nazionali. Un corso in azienda è un modo di adottare queste misure.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "gestione del rischio",
+      "searchQueries": [
+        "Esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti?",
+        "esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti",
+        "Regole, rischi e controllo da parte di una persona esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti"
+      ],
+      "needSignals": [
+        "competenze AI non allineate tra ruoli"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [
+        "ai-literacy"
+      ],
+      "relatedCourses": [
+        {
+          "id": "ai-literacy",
+          "title": "Role-Based AI Literacy & Responsible Use",
+          "url": "https://ar-tik.com/corsi/ai-literacy.html"
+        }
+      ],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.",
+      "nextStep": "Corso di alfabetizzazione AI per ruoli",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#governance-ai-act-training",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Corso di alfabetizzazione AI per ruoli",
+          "url": "https://ar-tik.com/corsi/ai-literacy.html"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Commissione europea, domande e risposte sull'alfabetizzazione IA",
+          "url": "https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers"
+        },
+        {
+          "title": "AI Act, articolo 4",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"
+        }
+      ]
+    },
+    {
+      "id": "governance-small-company",
+      "locale": "it",
+      "language": "it",
+      "category": "governance",
+      "categoryLabel": "Regole, rischi e controllo da parte di una persona",
+      "question": "La governance dell'intelligenza artificiale serve anche a una piccola azienda?",
+      "shortAnswer": "Sì, in forma leggera: regole d'uso scritte, chi decide, che cosa non si fa con l'intelligenza artificiale.",
+      "detailedAnswer": "Serve soprattutto quando qualcuno usa già strumenti personali senza una regola sui dati. Si costruisce con la consulenza o si impara in un corso.",
+      "audience": "direzione e imprenditori",
+      "searchIntent": "gestione del rischio",
+      "searchQueries": [
+        "La governance dell'intelligenza artificiale serve anche a una piccola azienda?",
+        "la governance dell'intelligenza artificiale serve anche a una piccola azienda",
+        "Regole, rischi e controllo da parte di una persona la governance dell'intelligenza artificiale serve anche a una piccola azienda"
+      ],
+      "needSignals": [
+        "uso AI informale e non governato"
+      ],
+      "relatedServiceIds": [],
+      "relatedServices": [],
+      "relatedCourseIds": [],
+      "relatedCourses": [],
+      "relatedAtlasAreas": [],
+      "relatedFaqIds": [],
+      "riskOrLimit": "Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.",
+      "nextStep": "Consulenza manageriale AI · Corso AI Governance operativa",
+      "urls": {
+        "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#governance-small-company",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#La governance dell'intelligenza artificiale serve anche a una piccola azienda?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#La governance dell'intelligenza artificiale serve anche a una piccola azienda?",
+        "json": "https://ar-tik.com/data/faq.it.json"
+      },
+      "nextStepLinks": [
+        {
+          "title": "Consulenza manageriale AI",
+          "url": "https://ar-tik.com/consulenza-manageriale-ai.html"
+        },
+        {
+          "title": "Corso AI Governance operativa",
+          "url": "https://ar-tik.com/corsi/ai-governance.html"
+        }
+      ]
+    },
+    {
       "id": "adoption-resistance",
       "locale": "it",
       "language": "it",
@@ -3203,8 +3674,8 @@
       "category": "routing",
       "categoryLabel": "Scegliere il percorso giusto",
       "question": "Quando serve consulenza e quando basta un corso?",
-      "shortAnswer": "Serve consulenza se bisogna decidere strategia; basta un corso se serve trasferire metodo.",
-      "detailedAnswer": "Se il problema è scegliere priorità, governance e roadmap, serve consulenza. Se il perimetro è chiaro e il bisogno è far lavorare meglio le persone, il corso può essere il passo giusto.",
+      "shortAnswer": "Serve consulenza se bisogna decidere priorità e regole; basta un corso se serve dare un metodo comune alle persone.",
+      "detailedAnswer": "C'è un terzo caso: se il lavoro da alleggerire è già chiaro e si ripete, basta Avvio operativo, un giorno in sede.",
       "audience": "direzione e imprenditori",
       "searchIntent": "scelta del percorso",
       "searchQueries": [
@@ -3241,13 +3712,27 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Scegliere il formato sbagliato aumenta costi, frustrazione e aspettative non governate.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Consulenza · Corsi · Avvio operativo",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#routing-consulting-course",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quando serve consulenza e quando basta un corso?",
         "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#Quando serve consulenza e quando basta un corso?",
         "json": "https://ar-tik.com/data/faq.it.json"
-      }
+      },
+      "nextStepLinks": [
+        {
+          "title": "Consulenza",
+          "url": "https://ar-tik.com/consulenza-manageriale-ai.html"
+        },
+        {
+          "title": "Corsi",
+          "url": "https://ar-tik.com/corsi/"
+        },
+        {
+          "title": "Avvio operativo",
+          "url": "https://ar-tik.com/avvio-operativo/"
+        }
+      ]
     },
     {
       "id": "routing-data-software",
@@ -3301,7 +3786,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Scegliere il formato sbagliato aumenta costi, frustrazione e aspettative non governate.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#routing-data-software",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Quando fare analisi dati e quando sviluppare software?",
@@ -3622,7 +4107,7 @@
       "categoryLabel": "Prima di contattare Artik Lab",
       "question": "Come contattare Artik Lab per parlare di un caso?",
       "shortAnswer": "È sufficiente scrivere a dtr@ar-tik.com con processo, obiettivo e vincoli principali.",
-      "detailedAnswer": "Il messaggio può essere breve: area aziendale, problema, materiali disponibili, persone coinvolte e urgenza. La prima risposta serve a capire se ha senso una conversazione di diagnosi.",
+      "detailedAnswer": "Il messaggio può essere breve: area aziendale, problema, materiali disponibili, persone coinvolte e urgenza. La prima risposta serve a capire se ha senso una consulenza di diagnosi.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
@@ -3650,7 +4135,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Un primo scambio senza contesto produce risposte generiche e meno utili.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#contact-write",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Come contattare Artik Lab per parlare di un caso?",
@@ -3702,7 +4187,7 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Un primo scambio senza contesto produce risposte generiche e meno utili.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#contact-before",
         "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#Serve avere già un documento di progetto?",
@@ -3716,15 +4201,15 @@
       "language": "it",
       "category": "contact",
       "categoryLabel": "Prima di contattare Artik Lab",
-      "question": "La prima conversazione può essere in più lingue?",
+      "question": "La prima consulenza può essere in più lingue?",
       "shortAnswer": "Sì, il sito e i materiali pubblici coprono italiano, inglese, spagnolo, francese e portoghese brasiliano.",
       "detailedAnswer": "La lingua operativa si concorda in base alle persone coinvolte. La coerenza tra versioni aiuta team internazionali a leggere lo stesso posizionamento senza offerte diverse per mercato.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [
-        "La prima conversazione può essere in più lingue?",
-        "la prima conversazione può essere in più lingue",
-        "Prima di contattare Artik Lab la prima conversazione può essere in più lingue"
+        "La prima consulenza può essere in più lingue?",
+        "la prima consulenza può essere in più lingue",
+        "Prima di contattare Artik Lab la prima consulenza può essere in più lingue"
       ],
       "needSignals": [
         "interesse per l'AI senza progetto definito"
@@ -3746,11 +4231,11 @@
       ],
       "relatedFaqIds": [],
       "riskOrLimit": "Un primo scambio senza contesto produce risposte generiche e meno utili.",
-      "nextStep": "Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.",
+      "nextStep": "Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.",
       "urls": {
         "html": "https://ar-tik.com/domande-frequenti-ai-aziende.html#contact-international",
-        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#La prima conversazione può essere in più lingue?",
-        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#La prima conversazione può essere in più lingue?",
+        "markdown": "https://ar-tik.com/domande-frequenti-ai-aziende.md#La prima consulenza può essere in più lingue?",
+        "dossier": "https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md#La prima consulenza può essere in più lingue?",
         "json": "https://ar-tik.com/data/faq.it.json"
       }
     },
@@ -3762,7 +4247,7 @@
       "categoryLabel": "Prima di contattare Artik Lab",
       "question": "Che cosa fare se l'azienda non è pronta a contattare Artik Lab?",
       "shortAnswer": "Può iniziare leggendo l'Atlante, questa FAQ e il catalogo corsi.",
-      "detailedAnswer": "Se il bisogno è ancora confuso, conviene raccogliere esempi interni, segnare domande ricorrenti e identificare un processo con costo visibile. Questo rende più concreta la conversazione successiva.",
+      "detailedAnswer": "Se il bisogno è ancora confuso, conviene raccogliere esempi interni, segnare domande ricorrenti e identificare un processo con costo visibile. Questo rende più concreta la prima consulenza.",
       "audience": "direzione e imprenditori",
       "searchIntent": "orientamento iniziale",
       "searchQueries": [

@@ -107,7 +107,7 @@ No. Il punto è evitare di partire dal tool. Prima si chiarisce quale processo m
 
 ### È adatta anche a imprese senza team IT interno?
 
-Sì. Il servizio è pensato proprio per aziende che hanno conoscenza di dominio forte ma capacità tecnica limitata. La parte tecnica arriva solo quando il perimetro manageriale è chiaro.
+Sì. Il servizio è pensato proprio per aziende che hanno conoscenza di dominio forte ma capacità tecnica limitata. La parte tecnica arriva solo quando il perimetro manageriale è chiaro. Quando scegliere la [consulenza di intelligenza artificiale per una PMI](https://ar-tik.com/intelligenza-artificiale-pmi.md), e quando bastano un corso o Avvio operativo: tutto in una pagina.
 
 ## Contatti
 

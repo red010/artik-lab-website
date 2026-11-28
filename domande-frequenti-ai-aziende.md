@@ -2,26 +2,26 @@
 
 Domande per scegliere tra consulenza, corsi, analisi dati e software, prima di iniziare.
 
-## Le risposte servono a scegliere il passo successivo, non a leggere un listino.
+## Che cosa chiedono i nostri clienti
 
-Ogni risposta aiuta a capire il prossimo passo utile. Artik Lab parte da una prima conversazione di diagnosi, legge processo, dati, vincoli e responsabilità, poi propone il formato più adatto al contesto reale del cliente.
+Artik Lab analizza processo, dati, vincoli e responsabilità, poi propone il formato più adatto al contesto reale del cliente.
 
 Dataset JSON: https://ar-tik.com/data/faq.it.json
 Dossier LLM: https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md
 
 ## Esplorare per area o intenzione.
 
-- Dubbi prima di scrivere: costo, dati, tempi: 7. Risposte brevi su costo, dati, tempi e incentivi, prima di scrivere.
+- Dubbi prima di scrivere: costo, dati, tempi: 8. Risposte brevi su costo, dati, tempi e incentivi, prima di scrivere.
 - Da dove iniziare: 5. Quando l'azienda sente il bisogno di AI ma non ha ancora un progetto definito.
-- Prima conversazione e metodo: 5. Cosa succede prima di scegliere consulenza, corso, analisi o software.
+- Prima consulenza e metodo: 6. Cosa succede prima di scegliere consulenza, corso, analisi o software.
 - Costi, tempi e ROI: 5. Come ragionare su investimento, ritorno, priorità e rischio.
-- Dati, documenti e privacy: 5. Quando servono dati, come prepararli e quali controlli rispettare.
-- Consulenza manageriale AI: 5. Domande su regole, priorità, percorsi e chi decide in azienda.
-- Formazione e corsi AI: 5. Quando trasferire competenze a manager, team e funzioni aziendali.
-- Analisi dati agentica: 5. Quando serve capire se i dati già disponibili contengono informazioni di valore.
+- Dati, documenti e privacy: 7. Quando servono dati, come prepararli e quali controlli rispettare.
+- Consulenza manageriale AI: 6. Domande su regole, priorità, percorsi e chi decide in azienda.
+- Formazione e corsi AI: 6. Quando trasferire competenze a manager, team e funzioni aziendali.
+- Analisi dati agentica: 6. Quando serve capire se i dati già disponibili contengono informazioni di valore.
 - Software su misura e automazioni: 5. Quando serve costruire un sistema verificabile, non solo usare strumenti esistenti.
-- Atlante applicazioni AI: 4. Come usare gli esempi senza leggerli come prodotti già pronti.
-- Regole, rischi e controllo da parte di una persona: 4. Responsabilità, policy, controlli e limiti operativi dell'AI.
+- Atlante applicazioni AI: 5. Come usare gli esempi senza leggerli come prodotti già pronti.
+- Regole, rischi e controllo da parte di una persona: 6. Responsabilità, policy, controlli e limiti operativi dell'AI.
 - Far usare l'AI in azienda, senza iniziative isolate: 4. Come evitare resistenze, uso informale e iniziative isolate.
 - Scegliere il percorso giusto: 4. Differenze pratiche tra formazione, consulenza, analisi dati e sviluppo software.
 - Limiti dell'AI: 4. Quando fermarsi, non automatizzare o rimandare il progetto.
@@ -31,13 +31,13 @@ Dossier LLM: https://ar-tik.com/domande-frequenti-ai-aziende-dossier.md
 
 ### Quanto costa?
 
-Risposta breve: La proposta arriva dopo il parere o dopo la prima conversazione.
+Risposta breve: La proposta arriva dopo il parere o dopo la prima consulenza.
 
 Dettaglio operativo: In queste pagine non c'è un listino.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Dove stanno i dati durante il lavoro?
 
@@ -45,9 +45,9 @@ Risposta breve: In Avvio operativo i file restano nelle cartelle dell'azienda e 
 
 Dettaglio operativo: Nell'analisi dati si lavora su un estratto concordato, con un perimetro scritto.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### La consulenza serve a vendere poi un software?
 
@@ -55,7 +55,7 @@ Risposta breve: La consulenza non è la porta del software.
 
 Dettaglio operativo: Costruire, se serve, è una scelta successiva. Avvio operativo non collega il gestionale.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
 Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
@@ -65,19 +65,19 @@ Risposta breve: Un corso lascia modelli e criteri.
 
 Dettaglio operativo: Qui, in un giorno, resta una procedura in uso sui file dell'azienda — oppure un'analisi che dice se i dati bastano.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Quando si vede qualcosa di concreto?
 
 Risposta breve: Avvio operativo: un giorno in sede.
 
-Dettaglio operativo: Analisi: dopo l'estratto concordato. Prima conversazione: 30 minuti, gratuita.
+Dettaglio operativo: Analisi: dopo l'estratto concordato. Prima consulenza: 30 minuti, gratuita.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Si può usare un incentivo o un fondo per questo lavoro?
 
@@ -85,9 +85,9 @@ Risposta breve: Si può richiedere una verifica di ammissibilità.
 
 Dettaglio operativo: Il lavoro deve comunque reggere senza incentivo: non si promettono bandi né importi.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Quante attività si possono fare, una dopo l'altra?
 
@@ -95,22 +95,34 @@ Risposta breve: Si decide con l'azienda, in base alle necessità.
 
 Dettaglio operativo: Un lavoro per volta, portato fino in fondo.
 
-Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima conversazione.
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
+
+### Che cosa si può automatizzare in un giorno, e che cosa no?
+
+Risposta breve: In un giorno si porta fino in fondo un lavoro solo: un'offerta da una mail, un plico di documenti, un report da un export Excel.
+
+Dettaglio operativo: Resta una procedura scritta, sui file dell'azienda. Il lavoro è finito quando una persona la usa sui file veri, la settimana dopo. Non resta un software, né un collegamento al gestionale, né un sistema che invia da solo.
+
+Limite da considerare: Le risposte valgono per i servizi come sono descritti in queste pagine; il caso specifico si chiarisce nel parere o nella prima consulenza.
+
+Prossimo passo: [Avvio operativo](https://ar-tik.com/avvio-operativo/index.md)
 
 
 ## Da dove iniziare
 
-### Da dove conviene partire se l'azienda non ha ancora un progetto AI definito?
+### Da dove comincia una PMI che vuole usare l'intelligenza artificiale?
 
-Risposta breve: Conviene partire da un processo, non da uno strumento.
+Risposta breve: Da un lavoro, non da uno strumento.
 
-Dettaglio operativo: Il primo lavoro è scegliere una decisione ricorrente, un costo visibile o un rischio che vale la pena ridurre. La prima conversazione serve a capire se il passo corretto è consulenza, corso, analisi dati o prototipo controllato.
+Dettaglio operativo: Si sceglie un compito che si ripete, una decisione che arriva tardi o un costo visibile. Se il lavoro è chiaro, si parte da Avvio operativo; se non lo è, da un corso o dalla consulenza.
 
 Limite da considerare: Partire dal modello o dal tool crea spesso prove isolate senza ritorno misurabile.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: [Prima consulenza gratuita di 30 minuti](mailto:dtr@ar-tik.com?subject=%5BPrima%20consulenza%5D%20Domanda%20da%20ar-tik.com)
+
+Collegamenti utili: [da dove parte una PMI con l'intelligenza artificiale](https://ar-tik.com/intelligenza-artificiale-pmi.md)
 
 ### Come scegliere il primo processo da migliorare con l'AI?
 
@@ -120,7 +132,7 @@ Dettaglio operativo: Sono buoni candidati i passaggi con email ripetitive, docum
 
 Limite da considerare: Partire dal modello o dal tool crea spesso prove isolate senza ritorno misurabile.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Un'impresa senza team IT interno può iniziare?
 
@@ -153,9 +165,9 @@ Limite da considerare: Partire dal modello o dal tool crea spesso prove isolate 
 Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
 
-## Prima conversazione e metodo
+## Prima consulenza e metodo
 
-### Che cosa preparare per la prima conversazione?
+### Che cosa preparare per la prima consulenza?
 
 Risposta breve: È utile preparare un processo, un esempio di materiale e una decisione da migliorare.
 
@@ -163,17 +175,17 @@ Dettaglio operativo: Non servono documenti perfetti. Bastano contesto, vincoli, 
 
 Limite da considerare: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### Quanto dura la prima conversazione?
+### Quanto dura la prima consulenza?
 
 Risposta breve: Trenta minuti, gratuiti, per capire il perimetro iniziale.
 
-Dettaglio operativo: L'obiettivo non è risolvere tutto nell'incontro, ma distinguere bisogno, vincoli e prossimo passo. Dopo la conversazione può emergere una proposta di corso, consulenza, analisi dati o prototipo.
+Dettaglio operativo: L'obiettivo non è risolvere tutto nell'incontro, ma distinguere bisogno, vincoli e prossimo passo. Dopo la consulenza può emergere una proposta di corso, consulenza, analisi dati o prototipo.
 
 Limite da considerare: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Che cosa esce dalla diagnosi iniziale?
 
@@ -185,7 +197,7 @@ Limite da considerare: Una diagnosi troppo generica non basta per scegliere inve
 
 Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
-### Chi dovrebbe partecipare alla prima conversazione?
+### Chi dovrebbe partecipare alla prima consulenza?
 
 Risposta breve: Serve almeno chi conosce il processo e chi può decidere le priorità.
 
@@ -193,17 +205,27 @@ Dettaglio operativo: La presenza di direzione, funzione coinvolta e referente op
 
 Limite da considerare: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### Che cosa succede dopo la prima conversazione?
+### Che cosa succede dopo la prima consulenza?
 
 Risposta breve: Si decide se approfondire, formare, analizzare dati, costruire un prototipo o fermarsi.
 
-Dettaglio operativo: La conversazione non obbliga a un progetto. Serve a trasformare una domanda vaga in una scelta pratica, con perimetro, priorità, rischi e criteri di controllo più chiari.
+Dettaglio operativo: La consulenza non obbliga a un progetto. Serve a trasformare una domanda vaga in una scelta pratica, con perimetro, priorità, rischi e criteri di controllo più chiari.
 
 Limite da considerare: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
+
+### Quanto tempo deve dedicare il personale, e chi deve esserci?
+
+Risposta breve: Dipende dal percorso.
+
+Dettaglio operativo: Avvio operativo: un giorno in sede, con chi fa il lavoro oggi e la persona che userà la procedura. Corsi: da un modulo breve fino a 8 ore, secondo il percorso. Consulenza: direzione e responsabili dei processi; l'impegno si chiarisce nella prima consulenza.
+
+Limite da considerare: Una diagnosi troppo generica non basta per scegliere investimento, responsabilità e dati.
+
+Prossimo passo: [Prima consulenza gratuita di 30 minuti](mailto:dtr@ar-tik.com?subject=%5BPrima%20consulenza%5D%20Domanda%20da%20ar-tik.com)
 
 
 ## Costi, tempi e ROI
@@ -216,17 +238,17 @@ Dettaglio operativo: Prima di stimare serve capire se si parla di formazione, di
 
 Limite da considerare: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### Come valutare il ritorno di un progetto AI?
+### Come si capisce se l'intelligenza artificiale conviene a una PMI?
 
-Risposta breve: Il ROI si valuta confrontando costo attuale, miglioramento possibile e azioni realmente attivabili.
+Risposta breve: Si confronta quanto costa oggi un lavoro con quanto tempo si può liberare.
 
-Dettaglio operativo: Prima del modello servono baseline, KPI e responsabilità. Se l'AI produce un segnale ma nessuno può agire, il valore resta teorico; se cambia una decisione frequente, il ritorno diventa stimabile.
+Dettaglio operativo: Il calcolatore in home fa questo conto con cinque dati inseriti dall'azienda. Se il segnale arriva ma nessuno può agire, il valore resta teorico: il ritorno non si promette prima di conoscere processo e dati.
 
 Limite da considerare: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
 
-Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
+Prossimo passo: [Calcolatore di valore](https://ar-tik.com/#valore) · [AI Business Case & ROI Sprint](https://ar-tik.com/corsi/ai-business-case-roi.md)
 
 ### Quanto tempo serve per vedere un primo risultato?
 
@@ -236,7 +258,7 @@ Dettaglio operativo: Il risultato iniziale può essere mappa, policy, corso adat
 
 Limite da considerare: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Si può iniziare con un progetto piccolo?
 
@@ -246,7 +268,7 @@ Dettaglio operativo: Un caso piccolo permette di verificare dati, responsabilit�
 
 Limite da considerare: Il ROI non va promesso prima di conoscere processo, baseline, dati e azioni possibili.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Come ridurre il rischio di spendere su un progetto AI sbagliato?
 
@@ -271,15 +293,15 @@ Limite da considerare: Dati personali, regolati o riservati richiedono minimizza
 
 Prossimo passo: Valutare un'analisi dati agentica se serve capire se i dati bastano, prima di costruire.
 
-### L'AI può lavorare anche su documenti, email e procedure?
+### Si può avere un assistente che risponde sui documenti aziendali?
 
-Risposta breve: Sì, molti casi partono da materiali testuali già presenti in azienda.
+Risposta breve: Sì, se le fonti sono chiare e una persona controlla le risposte.
 
-Dettaglio operativo: Contratti, manuali, ticket, email e procedure possono diventare ricerca, sintesi, controlli o bozze. Servono però fonti chiare, permessi, revisione umana e confini su cosa l'AI può o non può fare.
+Dettaglio operativo: Per chi lavora sui documenti c'è un corso che insegna a leggerli, classificarli e ritrovarli. Per i team tecnici c'è un percorso sui sistemi che rispondono citando i documenti aziendali.
 
 Limite da considerare: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
 
-Prossimo passo: Usare l'Atlante per riconoscere pattern simili prima di definire il progetto.
+Prossimo passo: [Corso: gestire i documenti con AI](https://ar-tik.com/corsi/ai-documenti.md) · [RAG Engineering](https://ar-tik.com/corsi/rag-engineering.md)
 
 ### Come evitare rischi privacy con l'AI?
 
@@ -310,6 +332,26 @@ Dettaglio operativo: Non sempre si costruisce un modello. A volte il lavoro migl
 Limite da considerare: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
 
 Prossimo passo: Valutare un'analisi dati agentica se serve capire se i dati bastano, prima di costruire.
+
+### Si possono preparare preventivi e offerte partendo dalle email con l'intelligenza artificiale?
+
+Risposta breve: Sì.
+
+Dettaglio operativo: Dalla mail e dai PDF di richiesta si compone una bozza di offerta sul modello dell'azienda, con l'elenco di ciò che manca. Prezzo, sconto e invio restano a chi vende, che rilegge prima di inviare.
+
+Limite da considerare: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
+
+Prossimo passo: [Offerte e listini da posta e file](https://ar-tik.com/avvio-operativo/offerte-da-posta.md)
+
+### Si può usare l'intelligenza artificiale sui fogli Excel che l'azienda usa già?
+
+Risposta breve: Sì, senza cambiare gestionale.
+
+Dettaglio operativo: Se il foglio è lo stesso report rifatto a mano ogni mese da un export, resta una procedura che lo rigenera: [Avvio operativo, report da export Excel](https://ar-tik.com/avvio-operativo/#caso-report-da-export). Se invece il foglio non risponde a una domanda sui dati, per esempio perché calano le vendite, serve un'analisi: [Analisi dati agentica](https://ar-tik.com/analisi-dati-agentica.md). Quando serve un collegamento permanente ai sistemi, è [software tecnico](https://ar-tik.com/sviluppo-software-tecnico-ai.md).
+
+Limite da considerare: Dati personali, regolati o riservati richiedono minimizzazione, accessi e revisione competente.
+
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 
 ## Consulenza manageriale AI
@@ -364,6 +406,16 @@ Limite da considerare: Senza sponsor interno e decisioni reali, la consulenza re
 
 Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
 
+### Come si sceglie un consulente di intelligenza artificiale per una PMI?
+
+Risposta breve: Con quattro domande.
+
+Dettaglio operativo: Parte da un processo o da uno strumento? Dice per iscritto che cosa resta in azienda? Accetta di dire «qui non conviene»? Vende licenze o competenze? Le risposte si verificano già nella prima consulenza.
+
+Limite da considerare: Senza sponsor interno e decisioni reali, la consulenza resta una mappa non applicata.
+
+Prossimo passo: [Consulenza manageriale AI](https://ar-tik.com/consulenza-manageriale-ai.md)
+
 
 ## Formazione e corsi AI
 
@@ -417,6 +469,16 @@ Limite da considerare: Un corso generico non cambia il lavoro se esempi, ruoli e
 
 Prossimo passo: Scegliere un corso o laboratorio se il bisogno principale è trasferire metodo al team.
 
+### Si può fare un corso di intelligenza artificiale in azienda, a Torino o nel resto d'Italia?
+
+Risposta breve: Sì.
+
+Dettaglio operativo: Nelle aziende di Torino e del Piemonte il corso si tiene in sede. Fuori dal Piemonte, il corso si tiene in sede o si segue da remoto. Ogni corso è adattato ai processi e ai materiali dell'azienda.
+
+Limite da considerare: Un corso generico non cambia il lavoro se esempi, ruoli e regole restano lontani dal contesto.
+
+Prossimo passo: [Corsi AI per aziende](https://ar-tik.com/corsi/index.md)
+
 
 ## Analisi dati agentica
 
@@ -469,6 +531,16 @@ Dettaglio operativo: L'analisi può ordinare priorità, proporre segnali e spieg
 Limite da considerare: Se il dato non contiene segnale, forzare il modello produce costi e false certezze.
 
 Prossimo passo: Valutare un'analisi dati agentica se serve capire se i dati bastano, prima di costruire.
+
+### Si possono leggere con l'intelligenza artificiale i dati del gestionale, per capire vendite, magazzino o clienti?
+
+Risposta breve: Sì, partendo dai dati già disponibili e da una decisione da migliorare.
+
+Dettaglio operativo: L'analisi cerca un segnale, dice che cosa dice e che cosa non dice. Il risultato può anche essere «i dati non bastano», con l'elenco di che cosa manca: è il modo più economico di evitare un progetto sbagliato.
+
+Limite da considerare: Se il dato non contiene segnale, forzare il modello produce costi e false certezze.
+
+Prossimo passo: [Analisi dati agentica](https://ar-tik.com/analisi-dati-agentica.md)
 
 
 ## Software su misura e automazioni
@@ -564,7 +636,17 @@ Dettaglio operativo: Se manca una scelta manageriale serve consulenza; se manca 
 
 Limite da considerare: Un pattern pubblico non va trattato come promessa standard o soluzione pronta.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
+
+### Funziona anche per un'azienda di produzione, un'impresa edile o uno studio tecnico?
+
+Risposta breve: Sì: cambia il documento, non il metodo.
+
+Dettaglio operativo: In produzione, un esempio è il controllo fra ordine, conferma e documento di trasporto. In un'impresa edile, il plico di documenti che clienti e gare chiedono ogni volta. In uno studio tecnico, i programmi di calcolo e i dati vecchi da rendere leggibili.
+
+Limite da considerare: Un pattern pubblico non va trattato come promessa standard o soluzione pronta.
+
+Prossimo passo: [Atlante delle applicazioni AI](https://ar-tik.com/atlante-applicazioni-ai-imprese.md) · [Avvio operativo](https://ar-tik.com/avvio-operativo/#esempi) · [Software tecnico](https://ar-tik.com/sviluppo-software-tecnico-ai.md)
 
 
 ## Regole, rischi e controllo da parte di una persona
@@ -608,6 +690,28 @@ Dettaglio operativo: La qualità non si valuta a impressione. Vanno definiti fon
 Limite da considerare: Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.
 
 Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governance e roadmap.
+
+### Esiste un obbligo di formazione sull'intelligenza artificiale per i dipendenti?
+
+Risposta breve: Dal 2 febbraio 2025 l'AI Act chiede alle imprese che usano sistemi di intelligenza artificiale di adottare misure per sostenere l'alfabetizzazione del personale.
+
+Dettaglio operativo: Dopo la modifica di luglio 2026 non è richiesto un livello specifico per ogni persona. Dal 2 agosto 2026 vigilano le autorità nazionali. Un corso in azienda è un modo di adottare queste misure.
+
+Fonte: [Commissione europea, domande e risposte sull'alfabetizzazione IA](https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers) · [AI Act, articolo 4](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4)
+
+Limite da considerare: Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.
+
+Prossimo passo: [Corso di alfabetizzazione AI per ruoli](https://ar-tik.com/corsi/ai-literacy.md)
+
+### La governance dell'intelligenza artificiale serve anche a una piccola azienda?
+
+Risposta breve: Sì, in forma leggera: regole d'uso scritte, chi decide, che cosa non si fa con l'intelligenza artificiale.
+
+Dettaglio operativo: Serve soprattutto quando qualcuno usa già strumenti personali senza una regola sui dati. Si costruisce con la consulenza o si impara in un corso.
+
+Limite da considerare: Senza confini di revisione umana, privacy e responsabilità, l'uso AI resta fragile.
+
+Prossimo passo: [Consulenza manageriale AI](https://ar-tik.com/consulenza-manageriale-ai.md) · [Corso AI Governance operativa](https://ar-tik.com/corsi/ai-governance.md)
 
 
 ## Far usare l'AI in azienda, senza iniziative isolate
@@ -657,13 +761,13 @@ Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governa
 
 ### Quando serve consulenza e quando basta un corso?
 
-Risposta breve: Serve consulenza se bisogna decidere strategia; basta un corso se serve trasferire metodo.
+Risposta breve: Serve consulenza se bisogna decidere priorità e regole; basta un corso se serve dare un metodo comune alle persone.
 
-Dettaglio operativo: Se il problema è scegliere priorità, governance e roadmap, serve consulenza. Se il perimetro è chiaro e il bisogno è far lavorare meglio le persone, il corso può essere il passo giusto.
+Dettaglio operativo: C'è un terzo caso: se il lavoro da alleggerire è già chiaro e si ripete, basta Avvio operativo, un giorno in sede.
 
 Limite da considerare: Scegliere il formato sbagliato aumenta costi, frustrazione e aspettative non governate.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: [Consulenza](https://ar-tik.com/consulenza-manageriale-ai.md) · [Corsi](https://ar-tik.com/corsi/index.md) · [Avvio operativo](https://ar-tik.com/avvio-operativo/index.md)
 
 ### Quando fare analisi dati e quando sviluppare software?
 
@@ -673,7 +777,7 @@ Dettaglio operativo: Se non è chiaro che i dati contengano valore, partire dall
 
 Limite da considerare: Scegliere il formato sbagliato aumenta costi, frustrazione e aspettative non governate.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Quando usare la FAQ e quando usare l'Atlante?
 
@@ -745,11 +849,11 @@ Prossimo passo: Aprire un percorso di consulenza per chiarire priorità, governa
 
 Risposta breve: È sufficiente scrivere a dtr@ar-tik.com con processo, obiettivo e vincoli principali.
 
-Dettaglio operativo: Il messaggio può essere breve: area aziendale, problema, materiali disponibili, persone coinvolte e urgenza. La prima risposta serve a capire se ha senso una conversazione di diagnosi.
+Dettaglio operativo: Il messaggio può essere breve: area aziendale, problema, materiali disponibili, persone coinvolte e urgenza. La prima risposta serve a capire se ha senso una consulenza di diagnosi.
 
 Limite da considerare: Un primo scambio senza contesto produce risposte generiche e meno utili.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Serve avere già un documento di progetto?
 
@@ -759,9 +863,9 @@ Dettaglio operativo: Un documento strutturato aiuta, ma non è indispensabile. �
 
 Limite da considerare: Un primo scambio senza contesto produce risposte generiche e meno utili.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
-### La prima conversazione può essere in più lingue?
+### La prima consulenza può essere in più lingue?
 
 Risposta breve: Sì, il sito e i materiali pubblici coprono italiano, inglese, spagnolo, francese e portoghese brasiliano.
 
@@ -769,13 +873,13 @@ Dettaglio operativo: La lingua operativa si concorda in base alle persone coinvo
 
 Limite da considerare: Un primo scambio senza contesto produce risposte generiche e meno utili.
 
-Prossimo passo: Portare il caso nella prima conversazione con processo, obiettivo, dati disponibili e vincoli.
+Prossimo passo: Portare il caso nella prima consulenza con processo, obiettivo, dati disponibili e vincoli.
 
 ### Che cosa fare se l'azienda non è pronta a contattare Artik Lab?
 
 Risposta breve: Può iniziare leggendo l'Atlante, questa FAQ e il catalogo corsi.
 
-Dettaglio operativo: Se il bisogno è ancora confuso, conviene raccogliere esempi interni, segnare domande ricorrenti e identificare un processo con costo visibile. Questo rende più concreta la conversazione successiva.
+Dettaglio operativo: Se il bisogno è ancora confuso, conviene raccogliere esempi interni, segnare domande ricorrenti e identificare un processo con costo visibile. Questo rende più concreta la prima consulenza.
 
 Limite da considerare: Un primo scambio senza contesto produce risposte generiche e meno utili.
 
